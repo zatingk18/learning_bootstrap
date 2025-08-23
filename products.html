@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products</title>
+    <link rel="stylesheet" href="css/bootstrap_min.css">
+    <style>
+      .nav-item:hover{
+        background-color: chocolate;
+      }
+    </style>
+</head>
+<body>
+     <!-- header start -->
+
+    <nav class="navbar navbar-expand-lg bg-success " data-bs-theme="dark">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">
+        <img src="images/cnc.jpg" alt="Logo" width="50" height="34" class="d-inline-block align-text-top">
+        SriGaneshEngWorks</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link " aria-current="page" href="index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="about.html">about us</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="servises.html">services</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active bg-danger" href="products.html">products</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="gallary.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            gallary
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="photo.html">photo</a></li>
+            <li><a class="dropdown-item" href="video.html">video</a></li>
+          </ul>
+        </li> 
+        <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact us</a>
+        </li>
+        
+      </ul>
+      
+    </div>
+  </div>
+</nav>
+    <!-- header End-->
+   <main>
+       <!-- card start -->
+       <section class="mt-5 bg-dark">
+      <div class="container ">
+        <div class="row">
+          <h1 class="text-white text-center">Services</h1>
+          <div class="col-md-3">
+            <div class="card">
+              <img src="images/homeinterior.jpg" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-title">HomeInterior</h5>
+                <p class="card-text">Some quick example text to build on the
+                  card title and make up the bulk of the card’s content.</p>
+                  <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#HomeInterior">
+  more info...
+</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div class="card">
+              <img src="images/watch.jpg" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-title">Watch</h5>
+                <p class="card-text">Some quick example text to build on the
+                  card title and make up the bulk of the card’s content.</p>
+                  <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#watch">
+  more info...
+</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div class="card">
+              <img src="images/bird.jpg" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-title">bird</h5>
+                <p class="card-text">Some quick example text to build on the
+                  card title and make up the bulk of the card’s content.</p>
+                <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#bird">
+  more info...
+</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div class="card" >
+              <img src="images/goumbik.jpg" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-title">goumbik</h5>
+                <p class="card-text">Some quick example text to build on the
+                  card title and make up the bulk of the card’s content.</p>
+                  <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#goumbik">
+  more info...
+</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+      <!-- card end -->
+   </main>
+<!-- homeinterior Modal start -->
+<div class="modal fade" id="HomeInterior" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">home Interior</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro itaque nostrum repellendus similique eum consectetur molestiae iste dicta laudantium nesciunt quibusdam qui voluptas, libero obcaecati omnis. Explicabo eius ullam incidunt?</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        
+      </div>
+    </div>
+  </div>
+</div>
+<!-- homeinterior Modal end -->
+
+ <!-- watch Modal start -->
+<div class="modal fade" id="watch" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">watch</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro itaque nostrum repellendus similique eum consectetur molestiae iste dicta laudantium nesciunt quibusdam qui voluptas, libero obcaecati omnis. Explicabo eius ullam incidunt?</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        
+      </div>
+    </div>
+  </div>
+</div>
+<!--watch Modal end -->
+
+ <!-- bird Modal start -->
+<div class="modal fade" id="bird" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">bird</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro itaque nostrum repellendus similique eum consectetur molestiae iste dicta laudantium nesciunt quibusdam qui voluptas, libero obcaecati omnis. Explicabo eius ullam incidunt?</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        
+      </div>
+    </div>
+  </div>
+</div>
+<!--bird Modal end -->
+
+<!-- goumbik Modal start -->
+<div class="modal fade" id="goumbik" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">goumbik</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro itaque nostrum repellendus similique eum consectetur molestiae iste dicta laudantium nesciunt quibusdam qui voluptas, libero obcaecati omnis. Explicabo eius ullam incidunt?</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        
+      </div>
+    </div>
+  </div>
+</div>
+<!--goumbik Modal end -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
