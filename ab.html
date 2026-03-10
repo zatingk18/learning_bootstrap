@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>About Us - Brew Haven Coffee Shop</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Dark theme with modern elegance */
+        body {
+            background: linear-gradient(to bottom, #1a202c, #2d3748);
+            color: #f7fafc;
+            font-family: 'Roboto', sans-serif;
+        }
+        .hero-bg {
+            background-image: url('https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/9a845a24-10c5-487c-b72d-8d3793894fad.png');
+            background-size: cover;
+            background-position: center;
+            height: 70vh;
+        }
+        .card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+        }
+        .fade-in {
+            animation: fadeInUp 1.5s ease-out;
+        }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="m-0 p-0">
+    <!-- Header -->
+    <header class="bg-gray-800 text-white p-4 shadow-lg">
+        <div class="container mx-auto flex justify-between items-center">
+            <h1 class="text-3xl font-bold text-yellow-400">Brew Haven</h1>
+            <nav class="space-x-6 hidden lg:flex">
+                <a href="#" class="hover:text-yellow-400 transition duration-300">Home</a>
+                <a href="#" class="hover:text-yellow-400 transition duration-300">Menu</a>
+                <a href="#" class="hover:text-yellow-400 transition duration-300">About</a>
+                <a href="#" class="hover:text-yellow-400 transition duration-300">Contact</a>
+            </nav>
+            <button id="menu-toggle" class="lg:hidden focus:outline-none">
+                <span class="block w-6 h-1 bg-white mb-1 rounded"></span>
+                <span class="block w-6 h-1 bg-white mb-1 rounded"></span>
+                <span class="block w-6 h-1 bg-white rounded"></span>
+            </button>
+        </div>
+        <div id="mobile-menu" class="lg:hidden mt-4 hidden">
+            <a href="#" class="block py-2 text-white hover:text-yellow-400 transition duration-300">Home</a>
+            <a href="#" class="block py-2 text-white hover:text-yellow-400 transition duration-300">Menu</a>
+            <a href="#" class="block py-2 text-white hover:text-yellow-400 transition duration-300">About</a>
+            <a href="#" class="block py-2 text-white hover:text-yellow-400 transition duration-300">Contact</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-bg flex items-center justify-center text-center relative">
+        <div class="absolute inset-0 bg-black bg-opacity-60"></div>
+        <div class="z-10 p-8 rounded-lg max-w-2xl fade-in">
+            <h2 class="text-6xl font-bold mb-4 text-yellow-400">About Brew Haven</h2>
+            <p class="text-xl mb-6">Discover our passion for perfect brews and community gatherings.</p>
+            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/3549c911-0f16-482c-a1e3-1e39b280c407.png" alt="Steamy coffee cup on a wooden coaster in a warm, cozy cafe setting with soft lighting and blurred background of coffee beans and grinder" class="w-48 h-48 mx-auto rounded-full shadow-2xl border-4 border-yellow-400" />
+        </div>
+    </section>
+
+    <!-- Our Story Section -->
+    <section class="py-20 px-6 bg-gray-100">
+        <div class="container mx-auto max-w-6xl">
+            <h2 class="text-5xl font-bold text-center mb-12 text-gray-800 fade-in">Our Story</h2>
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="fade-in">
+                    <p class="text-lg leading-relaxed mb-6 text-gray-700">Founded in 2010 by coffee enthusiasts Alex and Maria Thompson, Brew Haven began as a humble venture in a vibrant city spot. Our journey transformed a simple idea into a sanctuary where exceptional coffee meets lasting friendships.</p>
+                    <p class="text-lg leading-relaxed mb-6 text-gray-700">We proudly source beans from responsible farms in Colombia and Ethiopia, championing sustainable practices. Our expert roasters craft an exquisite range, from robust espressos to velvety lattes and invigorating cold brews.</p>
+                    <p class="text-lg leading-relaxed text-gray-700">Coffee is more than just a beverage here—it's a bridge. Explore our artful lattes or enjoy serene moments with a classic cappuccino, creating cherished experiences together.</p>
+                </div>
+                <div class="fade-in">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/2213af4e-c58b-4257-86ef-ae46858a02ab.png" alt="Cozy coffee shop interior with wooden tables, people chatting, barista brewing coffee, strings of hanging lights, and shelves stocked with coffee mugs and beans" class="rounded-xl shadow-2xl w-full h-96 object-cover" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Mission and Vision Section -->
+    <section class="py-20 px-6 bg-gray-800">
+        <div class="container mx-auto max-w-5xl text-center">
+            <h2 class="text-5xl font-bold mb-12 text-yellow-400 fade-in">Our Mission & Vision</h2>
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="fade-in bg-gray-700 p-8 rounded-xl">
+                    <h3 class="text-3xl font-semibold mb-6 text-yellow-400">Our Mission</h3>
+                    <p class="text-white text-lg leading-relaxed">To deliver unparalleled coffee that energizes, strengthens community ties, and upholds ethical sourcing for a better world.</p>
+                </div>
+                <div class="fade-in bg-gray-700 p-8 rounded-xl">
+                    <h3 class="text-3xl font-semibold mb-6 text-yellow-400">Our Vision</h3>
+                    <p class="text-white text-lg leading-relaxed">To be the leading coffee destination known for inspiring moments, sustainable practices, and a welcoming atmosphere that brings people together worldwide.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Team Section -->
+    <section class="py-20 px-6 bg-gray-100">
+        <div class="container mx-auto max-w-6xl">
+            <h2 class="text-5xl font-bold text-center mb-16 text-gray-800 fade-in">Meet the Team</h2>
+            <div class="grid lg:grid-cols-3 gap-10">
+                <div class="text-center card bg-white p-8 rounded-xl shadow-lg">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/8e3248f4-dcdf-494d-a04a-abdad39c48ad.png" alt="Friendly barista with apron, holding a coffee cup, smiling warmly in a professional kitchen setting with coffee machines in the background" class="w-40 h-40 rounded-full mx-auto mb-6 border-4 border-gray-400" />
+                    <h3 class="text-2xl font-semibold mb-2 text-gray-800">Alex Thompson</h3>
+                    <p class="text-gray-600 mb-4">Founder & Roaster</p>
+                    <p class="text-gray-700 italic">"Brewing joy, one cup at a time."</p>
+                </div>
+                <div class="text-center card bg-white p-8 rounded-xl shadow-lg">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/1a84f246-b0b9-4243-ae77-3198c3baa0ac.png" alt="Detailed portrait of a skilled barista crafting latte art on a cappuccino, with focused expression and coffee shop interior behind" class="w-40 h-40 rounded-full mx-auto mb-6 border-4 border-gray-400" />
+                    <h3 class="text-2xl font-semibold mb-2 text-gray-800">Lead Barista</h3>
+                    <p class="text-gray-600 mb-4">Lead Barista</p>
+                    <p class="text-gray-700 italic">"Art in every espresso."</p>
+                </div>
+                <div class="text-center card bg-white p-8 rounded-xl shadow-lg">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/ff572c8a-8f05-442e-b31d-8e5287138d4a.png" alt="Cheerful customer service person assisting patrons in a cozy cafe, with a welcoming smile and background of coffee displays" class="w-40 h-40 rounded-full mx-auto mb-6 border-4 border-gray-400" />
+                    <h3 class="text-2xl font-semibold mb-2 text-gray-800">Sam Rivera</h3>
+                    <p class="text-gray-600 mb-4">Customer Relations</p>
+                    <p class="text-gray-700 italic">"Making every visit feel like home."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-20 px-6 bg-gray-800">
+        <div class="container mx-auto max-w-5xl">
+            <h2 class="text-5xl font-bold text-center mb-16 text-yellow-400 fade-in">What Our Customers Say</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <blockquote class="bg-gray-700 p-8 rounded-xl shadow-lg italic text-lg text-white fade-in">
+                    "The best espresso around—pure comfort in a cup!"<br />
+                    <cite class="text-yellow-400">- Jamie L., Regular</cite>
+                </blockquote>
+                <blockquote class="bg-gray-700 p-8 rounded-xl shadow-lg italic text-lg text-white fade-in">
+                    "Ideal ambiance for productivity or downtime. Love their ethical practices."<br />
+                    <cite class="text-yellow-400">- Taylor R., Enthusiast</cite>
+                </blockquote>
+                <blockquote class="bg-gray-700 p-8 rounded-xl shadow-lg italic text-lg text-white fade-in md:col-span-2 lg:col-span-1">
+                    "As a coffee lover, their craftsmanship is unmatched—every visit delights!"<br />
+                    <cite class="text-yellow-400">- Alex M., Blogger</cite>
+                </blockquote>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-10 px-6">
+        <div class="container mx-auto text-center">
+            <p class="text-lg">© 2023 Brew Haven Coffee Shop. All rights reserved.</p>
+            <div class="mt-6 space-x-6">
+                <a href="#" class="text-yellow-400 hover:text-yellow-300 transition duration-300">Facebook</a>
+                <a href="#" class="text-yellow-400 hover:text-yellow-300 transition duration-300">Instagram</a>
+                <a href="#" class="text-yellow-400 hover:text-yellow-300 transition duration-300">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('menu-toggle').addEventListener('click', function () {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+
+        // Intersection Observer for fade-in animations
+        const fadeIns = document.querySelectorAll('.fade-in');
+        const observer = new IntersectionObserver(
+            (entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('fade-in');
+                    }
+                });
+            },
+            { threshold: 0.1 }
+        );
+
+        fadeIns.forEach((el) => observer.observe(el));
+    </script>
+</body>
+</html>
